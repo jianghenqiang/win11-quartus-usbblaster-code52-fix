@@ -1,6 +1,7 @@
 ﻿# Win11下 Quartus 认不到 USB-Blaster（代码 52）解决方法
 
 > 我的设备环境：Windows 11 26H2（Build 26300）+ Quartus Prime Lite 18.1 + 原厂 USB-Blaster（VID_09FB&PID_6001）
+> 
 > 关键词：Quartus 识别不到芯片、USB-Blaster 代码 52、jtagconfig No JTAG hardware available、0xC0000428、交叉签名驱动
 
 ## 1.叠甲：我和AI agent交互多次才解决了这个问题，这篇文章是我最后让AI总结的解决方法，我没有按这个方法再走一遍。
